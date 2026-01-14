@@ -67,9 +67,9 @@ namespace Dg.Search.Interview.Migrations
                             b1.Property<int>("ProductId")
                                 .HasColumnType("INTEGER");
 
-                            b1.Property<int>("Id")
-                                .ValueGeneratedOnAdd()
-                                .HasColumnType("INTEGER");
+                            b1.Property<string>("Id")
+                                .HasMaxLength(20)
+                                .HasColumnType("TEXT");
 
                             b1.Property<string>("Name")
                                 .IsRequired()
@@ -90,8 +90,8 @@ namespace Dg.Search.Interview.Migrations
                                     b2.Property<int>("PropertyProductId")
                                         .HasColumnType("INTEGER");
 
-                                    b2.Property<int>("PropertyId")
-                                        .HasColumnType("INTEGER");
+                                    b2.Property<string>("PropertyId")
+                                        .HasColumnType("TEXT");
 
                                     b2.Property<int>("Id")
                                         .HasColumnType("INTEGER");

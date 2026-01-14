@@ -1,4 +1,6 @@
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
 
 namespace Dg.Search.Interview.Data;
 
@@ -27,7 +29,13 @@ public class Brand
 
 public class Property
 {
-    public int Id { get; set; }
+    [JsonPropertyName("Id")]
+    [NotMapped]
+    public int JsonId { get; set; }
+
+    [MaxLength(20)]
+    [JsonIgnore]
+    public string Id { get; set; } = string.Empty;
 
     [MaxLength(50)]
     public string Name { get; set; } = string.Empty;

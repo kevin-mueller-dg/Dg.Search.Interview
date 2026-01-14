@@ -18,17 +18,20 @@ public class SearchController(SearchDbContext searchDbContext)
         var query = searchInput.Query.ToLowerInvariant();
 
         var productQuery = searchDbContext.Products.Where(p => p.SearchableName.Contains(query));
-        
+
         productQuery = WithFilterQuery(searchInput, productQuery);
 
         var products = await productQuery.ToListAsync(cancellationToken);
-        
+
         var filters = AggregateFilters(products);
 
         return new SearchResult(products.Select(p => p.Name).ToArray(), filters);
     }
 
-    private static IQueryable<Product> WithFilterQuery(SearchInput searchInput, IQueryable<Product> productQuery)
+    private static IQueryable<Product> WithFilterQuery(
+        SearchInput searchInput,
+        IQueryable<Product> productQuery
+    )
     {
         foreach (var filterInput in searchInput.FilterSelection)
         {
@@ -85,6 +88,22 @@ public class SearchController(SearchDbContext searchDbContext)
         {
             product.SearchableName =
                 $"{product.Brand.Name.ToLowerInvariant()} {product.Name.ToLowerInvariant()}";
+
+            // this is very ugly.
+            // the nicer solution would be to deserialize into a separate object (which is 1-1 the json structure) and then map that to the DB model.
+            // however, I am lazy
+            foreach (var productProperty in product.Properties)
+            {
+                productProperty.Id = productProperty.JsonId.ToString();
+            }
+            product.Properties.Add(
+                new Property
+                {
+                    Id = "brand",
+                    Name = "Brand",
+                    Value = new Value { Id = product.Brand.Id, Title = product.Brand.Name },
+                }
+            );
         }
 
         searchDbContext.Products.AddRange(products);

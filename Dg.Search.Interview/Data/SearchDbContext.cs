@@ -15,7 +15,7 @@ public class SearchDbContext : DbContext
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
-        optionsBuilder.UseSqlite("search.db");
+        optionsBuilder.UseSqlite("Data Source=search.db");
 
         base.OnConfiguring(optionsBuilder);
     }

@@ -34,5 +34,5 @@ _(there aren't any points actually, don't worry)_
 
 - The search is _fuzzy_ (partial matches, case-insensitive, ...)
 - Products can be found via their brand name
-- 
+- It is possible to filter by brand
 

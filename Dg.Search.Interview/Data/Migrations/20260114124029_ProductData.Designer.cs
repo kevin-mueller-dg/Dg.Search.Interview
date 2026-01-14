@@ -7,10 +7,10 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace Dg.Search.Interview.Migrations
+namespace Dg.Search.Interview.Data.Migrations
 {
     [DbContext(typeof(SearchDbContext))]
-    [Migration("20260114102016_ProductData")]
+    [Migration("20260114124029_ProductData")]
     partial class ProductData
     {
         /// <inheritdoc />

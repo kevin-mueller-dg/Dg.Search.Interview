@@ -9,9 +9,6 @@ public class Product
     [MaxLength(50)]
     public string Name { get; init; } = string.Empty;
 
-    [MaxLength(100)]
-    public string SearchableName { get; set; } = string.Empty;
-
     public Brand Brand { get; init; } = new();
 
     public List<Property> Properties { get; init; } = [];

@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace Dg.Search.Interview.Migrations
+namespace Dg.Search.Interview.Data.Migrations
 {
     /// <inheritdoc />
     public partial class ProductData : Migration

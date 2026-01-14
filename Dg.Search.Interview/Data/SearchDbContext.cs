@@ -15,12 +15,9 @@ public class SearchDbContext : DbContext
             entity.OwnsMany(
                 p => p.Properties,
                 p =>
-                    p.OwnsOne(property => property.Value, value => value.HasIndex(v => v.Id))
-                        .HasIndex(property => property.Id)
+                    p.OwnsOne(property => property.Value)
             )
         );
-
-        modelBuilder.Entity<Product>(x => x.HasIndex(p => p.SearchableName));
 
         base.OnModelCreating(modelBuilder);
     }

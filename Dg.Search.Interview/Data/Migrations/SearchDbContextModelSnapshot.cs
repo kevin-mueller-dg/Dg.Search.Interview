@@ -27,14 +27,7 @@ namespace Dg.Search.Interview.Migrations
                         .HasMaxLength(50)
                         .HasColumnType("TEXT");
 
-                    b.Property<string>("SearchableName")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("TEXT");
-
                     b.HasKey("Id");
-
-                    b.HasIndex("SearchableName");
 
                     b.ToTable("Products");
                 });
@@ -78,8 +71,6 @@ namespace Dg.Search.Interview.Migrations
 
                             b1.HasKey("ProductId", "Id");
 
-                            b1.HasIndex("Id");
-
                             b1.ToTable("Property");
 
                             b1.WithOwner()
@@ -102,8 +93,6 @@ namespace Dg.Search.Interview.Migrations
                                         .HasColumnType("TEXT");
 
                                     b2.HasKey("PropertyProductId", "PropertyId");
-
-                                    b2.HasIndex("Id");
 
                                     b2.ToTable("Property");
 

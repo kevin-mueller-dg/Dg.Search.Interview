@@ -2,7 +2,7 @@ using Dg.Search.Interview.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace Dg.Search.Interview;
+namespace Dg.Search.Interview.Controller;
 
 [ApiController]
 [Route("search")]

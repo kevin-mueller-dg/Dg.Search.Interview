@@ -1,0 +1,4236 @@
+[
+  {
+    "id": 1,
+    "name": "IPhone 15 Pro",
+    "brand": {
+      "id": 1,
+      "name": "Apple"
+    },
+    "properties": [
+      {
+        "id": 1,
+        "name": "Camera",
+        "value": {
+          "id": 12,
+          "title": "12MP"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 11,
+          "title": "6.1 inches"
+        }
+      },
+      {
+        "id": 3,
+        "name": "Battery Capacity",
+        "value": {
+          "id": 10,
+          "title": "3000mAh"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 2,
+          "title": "Space Gray"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Very Good Frying Pan",
+    "brand": {
+      "id": 2,
+      "name": "TheFryingPanCompany"
+    },
+    "properties": [
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 10,
+          "title": "Stainless Steel"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 11,
+          "title": "10 inches"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 12,
+          "title": "1.5 kg"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Laptop Model A Pro",
+    "brand": {
+      "id": 3,
+      "name": "Samsung"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Laptop Model B Pro",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 2,
+          "title": "AMD Ryzen 7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 13,
+          "title": "16 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Laptop Model C Pro",
+    "brand": {
+      "id": 5,
+      "name": "LG"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Laptop Model D Pro",
+    "brand": {
+      "id": 9,
+      "name": "Dell"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 2,
+          "title": "AMD Ryzen 7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 13,
+          "title": "16 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Laptop Model E Pro",
+    "brand": {
+      "id": 10,
+      "name": "HP"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Laptop Model F Pro",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 2,
+          "title": "AMD Ryzen 7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 13,
+          "title": "16 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Laptop Model G Pro",
+    "brand": {
+      "id": 18,
+      "name": "Razer"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Laptop Model H Pro",
+    "brand": {
+      "id": 23,
+      "name": "Microsoft"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 2,
+          "title": "AMD Ryzen 7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 13,
+          "title": "16 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Laptop Model I Pro",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Laptop Model J Pro",
+    "brand": {
+      "id": 3,
+      "name": "Samsung"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 2,
+          "title": "AMD Ryzen 7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 13,
+          "title": "16 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Laptop Model K Pro",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 15,
+        "name": "Processor",
+        "value": {
+          "id": 1,
+          "title": "Intel i7"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Display Size",
+        "value": {
+          "id": 12,
+          "title": "14 inches"
+        }
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Smart TV 61 inch",
+    "brand": {
+      "id": 5,
+      "name": "LG"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Smart TV 62 inch",
+    "brand": {
+      "id": 9,
+      "name": "Dell"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 2,
+          "title": "Android TV"
+        }
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Smart TV 63 inch",
+    "brand": {
+      "id": 10,
+      "name": "HP"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Smart TV 64 inch",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 2,
+          "title": "Android TV"
+        }
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Smart TV 65 inch",
+    "brand": {
+      "id": 18,
+      "name": "Razer"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Smart TV 66 inch",
+    "brand": {
+      "id": 23,
+      "name": "Microsoft"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 2,
+          "title": "Android TV"
+        }
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Smart TV 67 inch",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Smart TV 68 inch",
+    "brand": {
+      "id": 3,
+      "name": "Samsung"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 2,
+          "title": "Android TV"
+        }
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Smart TV 69 inch",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Smart TV 70 inch",
+    "brand": {
+      "id": 5,
+      "name": "LG"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 1,
+          "title": "512GB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 1,
+          "title": "16GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 4,
+          "title": "Gray"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 2,
+          "title": "Android TV"
+        }
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Smart TV 71 inch",
+    "brand": {
+      "id": 9,
+      "name": "Dell"
+    },
+    "properties": [
+      {
+        "id": 13,
+        "name": "Storage Capacity",
+        "value": {
+          "id": 2,
+          "title": "1TB"
+        }
+      },
+      {
+        "id": 14,
+        "name": "RAM",
+        "value": {
+          "id": 2,
+          "title": "32GB"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Resolution",
+        "value": {
+          "id": 1,
+          "title": "4K UHD"
+        }
+      },
+      {
+        "id": 16,
+        "name": "Operating System",
+        "value": {
+          "id": 1,
+          "title": "WebOS"
+        }
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Headphones X100",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Headphones X101",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Headphones X102",
+    "brand": {
+      "id": 25,
+      "name": "Sennheiser"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Headphones X103",
+    "brand": {
+      "id": 26,
+      "name": "Bose"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Headphones X104",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Headphones X105",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Headphones X106",
+    "brand": {
+      "id": 25,
+      "name": "Sennheiser"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Headphones X107",
+    "brand": {
+      "id": 26,
+      "name": "Bose"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Headphones X108",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Headphones X109",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Headphones X110",
+    "brand": {
+      "id": 25,
+      "name": "Sennheiser"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Headphones X111",
+    "brand": {
+      "id": 26,
+      "name": "Bose"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Headphones X112",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Headphones X113",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Headphones X114",
+    "brand": {
+      "id": 25,
+      "name": "Sennheiser"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Headphones X115",
+    "brand": {
+      "id": 26,
+      "name": "Bose"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Headphones X116",
+    "brand": {
+      "id": 4,
+      "name": "Sony"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Headphones X117",
+    "brand": {
+      "id": 17,
+      "name": "Logitech"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Headphones X118",
+    "brand": {
+      "id": 25,
+      "name": "Sennheiser"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 13,
+          "title": "250g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Headphones X119",
+    "brand": {
+      "id": 26,
+      "name": "Bose"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 5,
+          "title": "White"
+        }
+      },
+      {
+        "id": 17,
+        "name": "Wireless Technology",
+        "value": {
+          "id": 1,
+          "title": "Bluetooth 5.2"
+        }
+      },
+      {
+        "id": 12,
+        "name": "Weight",
+        "value": {
+          "id": 14,
+          "title": "300g"
+        }
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Coffee Machine X",
+    "brand": {
+      "id": 6,
+      "name": "Bosch"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Toaster Y",
+    "brand": {
+      "id": 19,
+      "name": "KitchenAid"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Vacuum Cleaner Z",
+    "brand": {
+      "id": 20,
+      "name": "Dyson"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Blender X",
+    "brand": {
+      "id": 21,
+      "name": "Nespresso"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Grill Y",
+    "brand": {
+      "id": 22,
+      "name": "Miele"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Coffee Machine Z",
+    "brand": {
+      "id": 29,
+      "name": "Weber"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Toaster X",
+    "brand": {
+      "id": 30,
+      "name": "DeLonghi"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Vacuum Cleaner Y",
+    "brand": {
+      "id": 6,
+      "name": "Bosch"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Blender Z",
+    "brand": {
+      "id": 19,
+      "name": "KitchenAid"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Grill X",
+    "brand": {
+      "id": 20,
+      "name": "Dyson"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Coffee Machine Y",
+    "brand": {
+      "id": 21,
+      "name": "Nespresso"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Toaster Z",
+    "brand": {
+      "id": 22,
+      "name": "Miele"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Vacuum Cleaner X",
+    "brand": {
+      "id": 29,
+      "name": "Weber"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Blender Y",
+    "brand": {
+      "id": 30,
+      "name": "DeLonghi"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Grill Z",
+    "brand": {
+      "id": 6,
+      "name": "Bosch"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Coffee Machine X",
+    "brand": {
+      "id": 19,
+      "name": "KitchenAid"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Toaster Y",
+    "brand": {
+      "id": 20,
+      "name": "Dyson"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Vacuum Cleaner Z",
+    "brand": {
+      "id": 21,
+      "name": "Nespresso"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Blender X",
+    "brand": {
+      "id": 22,
+      "name": "Miele"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Grill Y",
+    "brand": {
+      "id": 29,
+      "name": "Weber"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Coffee Machine Z",
+    "brand": {
+      "id": 30,
+      "name": "DeLonghi"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Toaster X",
+    "brand": {
+      "id": 6,
+      "name": "Bosch"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 3,
+          "title": "Silver"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Vacuum Cleaner Y",
+    "brand": {
+      "id": 19,
+      "name": "KitchenAid"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Blender Z",
+    "brand": {
+      "id": 20,
+      "name": "Dyson"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 1,
+          "title": "Black"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 12,
+          "title": "Plastic"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 2,
+          "title": "Battery"
+        }
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Grill X",
+    "brand": {
+      "id": 21,
+      "name": "Nespresso"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 6,
+          "title": "Red"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 11,
+          "title": "Metal"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Power Source",
+        "value": {
+          "id": 1,
+          "title": "Corded"
+        }
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Running Shoes Pro",
+    "brand": {
+      "id": 7,
+      "name": "Nike"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "T-Shirt Pro",
+    "brand": {
+      "id": 8,
+      "name": "Adidas"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 2,
+          "title": "Men"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 14,
+          "title": "Cotton"
+        }
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Jeans Pro",
+    "brand": {
+      "id": 15,
+      "name": "Levi's"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 15,
+          "title": "Denim"
+        }
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Jacket Pro",
+    "brand": {
+      "id": 16,
+      "name": "Patagonia"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 3,
+          "title": "Women"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Running Shoes Pro",
+    "brand": {
+      "id": 7,
+      "name": "Nike"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "T-Shirt Pro",
+    "brand": {
+      "id": 8,
+      "name": "Adidas"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 2,
+          "title": "Men"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 14,
+          "title": "Cotton"
+        }
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Jeans Pro",
+    "brand": {
+      "id": 15,
+      "name": "Levi's"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 15,
+          "title": "Denim"
+        }
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Jacket Pro",
+    "brand": {
+      "id": 16,
+      "name": "Patagonia"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 3,
+          "title": "Women"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Running Shoes Pro",
+    "brand": {
+      "id": 7,
+      "name": "Nike"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "T-Shirt Pro",
+    "brand": {
+      "id": 8,
+      "name": "Adidas"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 2,
+          "title": "Men"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 14,
+          "title": "Cotton"
+        }
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Jeans Pro",
+    "brand": {
+      "id": 15,
+      "name": "Levi's"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 15,
+          "title": "Denim"
+        }
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Jacket Pro",
+    "brand": {
+      "id": 16,
+      "name": "Patagonia"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 3,
+          "title": "Women"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Running Shoes Pro",
+    "brand": {
+      "id": 7,
+      "name": "Nike"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "T-Shirt Pro",
+    "brand": {
+      "id": 8,
+      "name": "Adidas"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 2,
+          "title": "Men"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 14,
+          "title": "Cotton"
+        }
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Jeans Pro",
+    "brand": {
+      "id": 15,
+      "name": "Levi's"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 15,
+          "title": "Denim"
+        }
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Jacket Pro",
+    "brand": {
+      "id": 16,
+      "name": "Patagonia"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 3,
+          "title": "Women"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Running Shoes Pro",
+    "brand": {
+      "id": 7,
+      "name": "Nike"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "T-Shirt Pro",
+    "brand": {
+      "id": 8,
+      "name": "Adidas"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 9,
+          "title": "Yellow"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 14,
+          "title": "XL"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 2,
+          "title": "Men"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 14,
+          "title": "Cotton"
+        }
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Jeans Pro",
+    "brand": {
+      "id": 15,
+      "name": "Levi's"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 7,
+          "title": "Blue"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 12,
+          "title": "M"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 1,
+          "title": "Unisex"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 15,
+          "title": "Denim"
+        }
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Jacket Pro",
+    "brand": {
+      "id": 16,
+      "name": "Patagonia"
+    },
+    "properties": [
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 8,
+          "title": "Green"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 13,
+          "title": "L"
+        }
+      },
+      {
+        "id": 20,
+        "name": "Gender",
+        "value": {
+          "id": 3,
+          "title": "Women"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Material",
+        "value": {
+          "id": 13,
+          "title": "Synthetic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Building Set 1",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Action Figure 2",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Gaming Console 3",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Board Game 4",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Building Set 5",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Action Figure 6",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Gaming Console 7",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Board Game 8",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Building Set 9",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Action Figure 10",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Gaming Console 11",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Board Game 12",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Building Set 13",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Action Figure 14",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Gaming Console 15",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Board Game 16",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Building Set 17",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Action Figure 18",
+    "brand": {
+      "id": 24,
+      "name": "Nintendo"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Gaming Console 19",
+    "brand": {
+      "id": 13,
+      "name": "Lego"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 1,
+          "title": "Modern"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 15,
+          "title": "Large"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Board Game 20",
+    "brand": {
+      "id": 14,
+      "name": "Hasbro"
+    },
+    "properties": [
+      {
+        "id": 21,
+        "name": "Style",
+        "value": {
+          "id": 2,
+          "title": "Classic"
+        }
+      },
+      {
+        "id": 11,
+        "name": "Size",
+        "value": {
+          "id": 16,
+          "title": "Compact"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Color",
+        "value": {
+          "id": 10,
+          "title": "Multi-color"
+        }
+      }
+    ]
+  }
+]

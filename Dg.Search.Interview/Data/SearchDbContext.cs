@@ -11,9 +11,16 @@ public class SearchDbContext : DbContext
         modelBuilder.Entity<Product>().HasKey(x => x.Id);
 
         modelBuilder.Entity<Product>(x => x.OwnsOne(p => p.Brand));
-        modelBuilder.Entity<Product>(x =>
-            x.OwnsMany(p => p.Properties, p => p.OwnsOne(y => y.Value))
+        modelBuilder.Entity<Product>(entity =>
+            entity.OwnsMany(
+                p => p.Properties,
+                p =>
+                    p.OwnsOne(property => property.Value, value => value.HasIndex(v => v.Id))
+                        .HasIndex(property => property.Id)
+            )
         );
+
+        modelBuilder.Entity<Product>(x => x.HasIndex(p => p.SearchableName));
 
         base.OnModelCreating(modelBuilder);
     }

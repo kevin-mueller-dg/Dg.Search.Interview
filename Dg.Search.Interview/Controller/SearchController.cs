@@ -9,16 +9,41 @@ namespace Dg.Search.Interview.Controller;
 [Route("search")]
 public class SearchController(SearchDbContext searchDbContext)
 {
-    [HttpGet("search-products")]
+    [HttpPost("search-products")]
     public async Task<ActionResult<SearchResult>> SearchAsync(
-        string query,
+        [FromBody] SearchInput searchInput,
         CancellationToken cancellationToken
     )
     {
-        var products = await searchDbContext
-            .Products.Where(p => p.Name.Contains(query))
-            .ToListAsync(cancellationToken);
+        var query = searchInput.Query.ToLowerInvariant();
 
+        var productQuery = searchDbContext.Products.Where(p => p.SearchableName.Contains(query));
+        
+        productQuery = WithFilterQuery(searchInput, productQuery);
+
+        var products = await productQuery.ToListAsync(cancellationToken);
+        
+        var filters = AggregateFilters(products);
+
+        return new SearchResult(products.Select(p => p.Name).ToArray(), filters);
+    }
+
+    private static IQueryable<Product> WithFilterQuery(SearchInput searchInput, IQueryable<Product> productQuery)
+    {
+        foreach (var filterInput in searchInput.FilterSelection)
+        {
+            productQuery = productQuery.Where(x =>
+                x.Properties.Any(p =>
+                    p.Id == filterInput.FilterId && filterInput.OptionIds.Contains(p.Value.Id)
+                )
+            );
+        }
+
+        return productQuery;
+    }
+
+    private static List<Filter> AggregateFilters(List<Product> products)
+    {
         var allMatchingProperties = products.SelectMany(p => p.Properties);
 
         var filters = new List<Filter>();
@@ -40,7 +65,7 @@ public class SearchController(SearchDbContext searchDbContext)
             );
         }
 
-        return new SearchResult(products.Select(p => p.Name).ToArray(), filters);
+        return filters;
     }
 
     [HttpGet("import")]
@@ -54,6 +79,12 @@ public class SearchController(SearchDbContext searchDbContext)
         if (products == null)
         {
             return;
+        }
+
+        foreach (var product in products)
+        {
+            product.SearchableName =
+                $"{product.Brand.Name.ToLowerInvariant()} {product.Name.ToLowerInvariant()}";
         }
 
         searchDbContext.Products.AddRange(products);

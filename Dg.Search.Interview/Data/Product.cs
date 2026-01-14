@@ -7,5 +7,35 @@ public class Product
     public int Id { get; init; }
 
     [MaxLength(50)]
-    public required string Name { get; init; }
+    public string Name { get; init; } = string.Empty;
+
+    public Brand Brand { get; set; } = new();
+
+    public List<Property> Properties { get; set; } = [];
+}
+
+public class Brand
+{
+    public int Id { get; set; }
+
+    [MaxLength(50)]
+    public string Name { get; set; } = string.Empty;
+}
+
+public class Property
+{
+    public int Id { get; set; }
+
+    [MaxLength(50)]
+    public string Name { get; set; } = string.Empty;
+
+    public Value Value { get; set; } = new();
+}
+
+public class Value
+{
+    public int Id { get; set; }
+
+    [MaxLength(50)]
+    public string Title { get; set; } = string.Empty;
 }

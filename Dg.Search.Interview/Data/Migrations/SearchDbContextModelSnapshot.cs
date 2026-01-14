@@ -31,6 +31,84 @@ namespace Dg.Search.Interview.Migrations
 
                     b.ToTable("Products");
                 });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Product", b =>
+                {
+                    b.OwnsOne("Dg.Search.Interview.Data.Brand", "Brand", b1 =>
+                        {
+                            b1.Property<int>("ProductId")
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<int>("Id")
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<string>("Name")
+                                .IsRequired()
+                                .HasMaxLength(50)
+                                .HasColumnType("TEXT");
+
+                            b1.HasKey("ProductId");
+
+                            b1.ToTable("Products");
+
+                            b1.WithOwner()
+                                .HasForeignKey("ProductId");
+                        });
+
+                    b.OwnsMany("Dg.Search.Interview.Data.Property", "Properties", b1 =>
+                        {
+                            b1.Property<int>("ProductId")
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<int>("Id")
+                                .ValueGeneratedOnAdd()
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<string>("Name")
+                                .IsRequired()
+                                .HasMaxLength(50)
+                                .HasColumnType("TEXT");
+
+                            b1.HasKey("ProductId", "Id");
+
+                            b1.ToTable("Property");
+
+                            b1.WithOwner()
+                                .HasForeignKey("ProductId");
+
+                            b1.OwnsOne("Dg.Search.Interview.Data.Value", "Value", b2 =>
+                                {
+                                    b2.Property<int>("PropertyProductId")
+                                        .HasColumnType("INTEGER");
+
+                                    b2.Property<int>("PropertyId")
+                                        .HasColumnType("INTEGER");
+
+                                    b2.Property<int>("Id")
+                                        .HasColumnType("INTEGER");
+
+                                    b2.Property<string>("Title")
+                                        .IsRequired()
+                                        .HasMaxLength(50)
+                                        .HasColumnType("TEXT");
+
+                                    b2.HasKey("PropertyProductId", "PropertyId");
+
+                                    b2.ToTable("Property");
+
+                                    b2.WithOwner()
+                                        .HasForeignKey("PropertyProductId", "PropertyId");
+                                });
+
+                            b1.Navigation("Value")
+                                .IsRequired();
+                        });
+
+                    b.Navigation("Brand")
+                        .IsRequired();
+
+                    b.Navigation("Properties");
+                });
 #pragma warning restore 612, 618
         }
     }

@@ -10,6 +10,11 @@ public class SearchDbContext : DbContext
     {
         modelBuilder.Entity<Product>().HasKey(x => x.Id);
 
+        modelBuilder.Entity<Product>(x => x.OwnsOne(p => p.Brand));
+        modelBuilder.Entity<Product>(x =>
+            x.OwnsMany(p => p.Properties, p => p.OwnsOne(y => y.Value))
+        );
+
         base.OnModelCreating(modelBuilder);
     }
 

@@ -11,7 +11,6 @@ public class SearchController(SearchDbContext searchDbContext)
 {
     [HttpPost("search-products")]
     public async Task<ActionResult<IReadOnlyCollection<string>>> SearchAsync(
-        [FromBody] SearchInput searchInput,
         CancellationToken cancellationToken
     )
     {

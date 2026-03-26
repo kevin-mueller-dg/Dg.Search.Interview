@@ -9,6 +9,11 @@ public class SearchDbContext : DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Product>().HasKey(x => x.Id);
+        modelBuilder.Entity<Product>().HasOne(x => x.Brand).WithMany(x => x.Products);
+        modelBuilder.Entity<Product>().HasMany(x => x.Properties).WithMany(x => x.Products);
+        modelBuilder.Entity<Brand>().HasKey(x => x.Id);
+        modelBuilder.Entity<Property>().HasKey(x => x.Id);
+        modelBuilder.Entity<Property>().OwnsOne(x => x.PropertyValue);
 
         base.OnModelCreating(modelBuilder);
     }

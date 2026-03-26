@@ -8,4 +8,34 @@ public class Product
 
     [MaxLength(50)]
     public required string Name { get; init; }
+    
+    public required Brand Brand { get; init; }
+    
+    public required Property[] Properties { get; init; }
 }
+
+public class Brand
+{
+    public int Id { get; init; }
+    [MaxLength(50)]
+    public required string Name { get; init; }
+    
+    public required Product[] Products { get; init; }
+}
+
+public class Property
+{
+    public int Id { get; init; }
+    [MaxLength(50)]
+    public required string Name { get; init; }
+    public required PropertyValue PropertyValue { get; init; }
+    public required Product[] Products { get; init; }
+}
+
+public class PropertyValue
+{
+    public int Id { get; init; }
+    [MaxLength(50)]
+    public required string Title { get; init; }
+}
+

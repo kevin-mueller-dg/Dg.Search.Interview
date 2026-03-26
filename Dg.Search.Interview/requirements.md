@@ -28,6 +28,10 @@ Your search should run on SQL. There is already a barebone `SearchDbContext.cs`,
 
 If we don't have enough time, simply describe how you would implement the schema, and we will use a pre-built schema.
 
+#### About the Data
+- Every product has a unique id
+- Every property has a unique id (meaning, the property `Display Size` will always have the id `2`)
+- The property value is **not** unique. It is only unique in combination with its parent **property id**
 
 #### Bonus Points
 _(there aren't any points actually, don't worry)_

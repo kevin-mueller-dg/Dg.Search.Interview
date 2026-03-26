@@ -16,7 +16,7 @@ namespace Dg.Search.Interview.Migrations
 #pragma warning disable 612, 618
             modelBuilder.HasAnnotation("ProductVersion", "10.0.2");
 
-            modelBuilder.Entity("Dg.Search.Interview.Data.Product", b =>
+            modelBuilder.Entity("Dg.Search.Interview.Data.Brand", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -29,7 +29,117 @@ namespace Dg.Search.Interview.Migrations
 
                     b.HasKey("Id");
 
+                    b.ToTable("Brand");
+                });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Product", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("BrandId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("BrandId");
+
                     b.ToTable("Products");
+                });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Property", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Property");
+                });
+
+            modelBuilder.Entity("ProductProperty", b =>
+                {
+                    b.Property<int>("ProductsId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("PropertiesId")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("ProductsId", "PropertiesId");
+
+                    b.HasIndex("PropertiesId");
+
+                    b.ToTable("ProductProperty");
+                });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Product", b =>
+                {
+                    b.HasOne("Dg.Search.Interview.Data.Brand", "Brand")
+                        .WithMany("Products")
+                        .HasForeignKey("BrandId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Brand");
+                });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Property", b =>
+                {
+                    b.OwnsOne("Dg.Search.Interview.Data.PropertyValue", "PropertyValue", b1 =>
+                        {
+                            b1.Property<int>("PropertyId")
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<int>("Id")
+                                .HasColumnType("INTEGER");
+
+                            b1.Property<string>("Title")
+                                .IsRequired()
+                                .HasMaxLength(50)
+                                .HasColumnType("TEXT");
+
+                            b1.HasKey("PropertyId");
+
+                            b1.ToTable("Property");
+
+                            b1.WithOwner()
+                                .HasForeignKey("PropertyId");
+                        });
+
+                    b.Navigation("PropertyValue")
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("ProductProperty", b =>
+                {
+                    b.HasOne("Dg.Search.Interview.Data.Product", null)
+                        .WithMany()
+                        .HasForeignKey("ProductsId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Dg.Search.Interview.Data.Property", null)
+                        .WithMany()
+                        .HasForeignKey("PropertiesId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Dg.Search.Interview.Data.Brand", b =>
+                {
+                    b.Navigation("Products");
                 });
 #pragma warning restore 612, 618
         }

@@ -10,11 +10,24 @@ namespace Dg.Search.Interview.Controller;
 public class SearchController(SearchDbContext searchDbContext)
 {
     [HttpPost("search-products")]
-    public async Task<ActionResult<IReadOnlyCollection<string>>> SearchAsync(
+    public async Task<ActionResult<Tuple<string[], string[]>>> SearchAsync([FromQuery] string search,
+        [FromQuery] string propertyId, [FromQuery] string propertyValueId, [FromBody] object body,
         CancellationToken cancellationToken
     )
     {
-        return await searchDbContext.Products.Select(p => p.Name).ToListAsync(cancellationToken);
+        var products = await searchDbContext.Products
+            .Where(p => p.Name.ToLower().Contains(search.ToLower()) && p.Properties.Any(a =>
+                a.Id == int.Parse(propertyId) && a.Value.Id == int.Parse(propertyValueId)))
+            .ToListAsync(cancellationToken);
+
+        var properties = products.SelectMany(p => p.Properties).GroupBy(p => p.Id);
+
+        return new Tuple<string[], string[]>(products.Select(p => p.Name).ToArray(),
+            properties.Select(p =>
+                    $"{p.First().Name}: {string.Join(",", p.Select(s => s.Value).GroupBy(g => g.Id).Select(s => s.First().Title + " - " + s.Count()))}")
+                .ToArray());
+
+        // return .Select(p => p.Name).ToListAsync(cancellationToken);
     }
 
     [HttpGet("import")]
@@ -25,10 +38,7 @@ public class SearchController(SearchDbContext searchDbContext)
             json,
             JsonSerializerOptions.Web
         );
-        if (products == null)
-        {
-            return;
-        }
+        if (products == null) return;
 
         searchDbContext.Products.AddRange(products);
         await searchDbContext.SaveChangesAsync(cancellationToken);
